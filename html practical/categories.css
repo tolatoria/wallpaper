@@ -1,0 +1,16 @@
+body{
+    background: linear-gradient(to right, brown, chocolate);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#categories{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex: 1 1 auto;
+    justify-content: space-around;
+    align-items: center;
+}
+#img{
+    width: 400px;
+    height: 400px;
+}

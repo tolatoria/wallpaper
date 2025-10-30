@@ -1,0 +1,44 @@
+body{
+    background: linear-gradient(to right, brown, chocolate);
+}
+li a{
+    text-decoration: none;
+    text-transform: uppercase;
+}
+a:link{
+    color:rgb(25, 73, 112);
+
+}
+a:visited{
+    color: rgb(25, 73, 112);
+}
+a:hover{
+    color: rgb(48, 97, 138);
+}
+#header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* img[src ^=images]{
+    border: 20px solid red;
+*/
+ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    gap: 2em;
+    margin-right: 2em;
+
+}
+input{
+    width: 20em;
+    height: 3em;
+    border: 2px solid chocolate;
+    border-radius: 5px;
+    background-color: rgb(241, 164, 108);
+    margin: 0.5em 0;
+}
+
+ 

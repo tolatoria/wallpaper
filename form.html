@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./image/logo 3.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Book A Session</title>
+</head>
+<body>
+    <header>
+        <h1>Book A Session With Us</h1>
+        <p>this is a form you will need to fill, to book for our services</p>
+    </header>
+    <main>
+        <article>
+            <form action="post">
+                <fieldset>
+                    <legend>personal info</legend>
+                    <p>
+                        <label for="yourName">Name:</label>
+                        <input type="text" name="yourName" id="yourName" placeholder="arian grande" required>
+                    </p>
+                    <p>
+                        <label for="tel">Phone Number:</label>
+                        <input type="tel" name="tel" id="tel" placeholder="08134526789" required>
+                    </p>
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" name="email" id="email" placeholder="toriashairlegance@gmail.com" required>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>info about the style you want</legend>
+                    <p>
+                        <label for="styleName">Style Name:</label>
+                        <input type="text" name="styleName" id="styleName" placeholder="cornrow">
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>the stylist you want</legend>
+                    <p> 
+                        <input type="radio" name="stylist" id="bella" value="bella">
+                        <label for="bella">Bella</label>
+                    </p>
+                    <p> 
+                        <input type="radio" name="stylist" id="vivian" value="vivian">
+                        <label for="vivian">Vivian</label>
+                    </p>
+                    <p> 
+                        <input type="radio" name="stylist" id="sultana" value="sultana">
+                        <label for="sultana">Sultana</label>
+                    </p>
+                    <p> 
+                        <input type="radio" name="stylist" id="dayo" value="dayo">
+                        <label for="dayo">Dayo</label>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Getting extension from us</legend>
+                    <p>
+                        <input type="radio" name="extension" id="yes" value="yes" required>
+                        <label for="yes"> Yes</label>
+                    </p>
+                    <p>
+                        <input type="radio" name="extension" id="no" value="no" required>
+                        <label for="no"> No</label>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <p>
+                        <legend>What type of extension</legend>
+                        <label for="typeOfExtension">Type Of Extension</label>
+                        <select name="extensionType" id="extensionType">
+                            <optgroup label="Attachment">
+                                <option value="lush">Lush</option>
+                                <option value="expression">Expression</option>
+                                <option value="darling"> Darling</option>
+                            </optgroup>
+                            <optgroup label="frenchCurls">
+                                <option value="bundle">Bundle</option>
+                                <option value="darling">Darling</option>
+                                <option value="lush">Lush</option>
+                                <option value="expression">Expression</option>
+                            </optgroup>
+                            <optgroup label="otherExtension">
+                                <option value="series">Series</option>
+                                <option value="passionTwist">Passion Twist</option>
+                                <option value="butterflyLocs">Butterfly Locs</option>
+                                <option value="bonestraightExpression">Bonestraight Expression</option>
+                            </optgroup>
+                            <option value="none">None</option>
+                        </select>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>wig to choose from</legend>
+                    <p>
+                        <input type="radio" name="wig" id="straight" value="straight">
+                        <label for="straight">Straight wig</label>
+                    </p>
+                    <p>
+                        <input type="radio" name="wig" id="curly" value="curly">
+                        <label for="curly">Curly wig</label>
+                    </p>
+                    <p>
+                        <input type="radio" name="wig" id="straight" value="straight">
+                        <label for="straight">Straight closure</label>
+                    </p>
+                    <p>
+                        <input type="radio" name="wig" id="curly" value="curly">
+                        <label for="curly">Curly closure</label>
+                    <p>
+                        <input type="radio" name="wig" id="straight" value="straight">
+                        <label for="straight">Straight 360frontal</label>
+                    </p>
+                    <p>
+                        <input type="radio" name="wig" id="curly" value="curly">
+                        <label for="curly">Curly 360frontal</label>
+                </fieldset>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </article>
+    </main>
+</body>
+</html>

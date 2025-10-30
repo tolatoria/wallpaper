@@ -1,0 +1,40 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    background:linear-gradient(to right, maroon, rgb(176, 176, 148), rgb(158, 83, 83));
+    color: #fff;
+}
+a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    /* background-color: gray; */
+    cursor: pointer;
+}
+a:hover, a:active{
+    color: brown;
+    /* background-color: azure; */
+}
+p{
+    font-size: 14px;
+}
+h1{
+    font-size: 40px;
+    font-weight: 700;
+}
+h2{
+    font-size: 30px;
+    font-weight: 400;
+}
+h3{
+    font-size: 20px;
+}
+table, tr, th, td{
+    border: 2px solid white;
+    width: 350px;
+    height: 60px;
+    border-collapse: collapse;
+}
+#categories{
+    display: flex;
+}
